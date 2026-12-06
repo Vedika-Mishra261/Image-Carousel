@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="Calm turquoise ocean under a bright morning sky">
+  <defs>
+    <linearGradient id="sky2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#8ad3dd"/>
+      <stop offset="0.55" stop-color="#d7f1ee"/>
+      <stop offset="1" stop-color="#fdf6e3"/>
+    </linearGradient>
+    <linearGradient id="sea2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4aa9b9"/>
+      <stop offset="1" stop-color="#10566f"/>
+    </linearGradient>
+    <linearGradient id="glow2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff4cc" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#fff4cc" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#sky2)"/>
+  <circle cx="880" cy="220" r="170" fill="#fff3c9" opacity="0.18"/>
+  <circle cx="880" cy="220" r="84" fill="#fff2c2"/>
+  <rect y="430" width="1200" height="320" fill="url(#sea2)"/>
+  <rect x="820" y="430" width="120" height="320" fill="url(#glow2)" opacity="0.5"/>
+  <path d="M0 470 Q150 440 300 470 T600 470 T900 470 T1200 470 L1200 520 L0 520 Z" fill="#5fb9c5" opacity="0.65"/>
+  <path d="M0 540 Q180 505 360 540 T720 540 T1080 540 T1200 540 L1200 600 L0 600 Z" fill="#2f8a9d" opacity="0.8"/>
+  <path d="M0 630 Q200 590 400 630 T800 630 T1200 630 L1200 700 L0 700 Z" fill="#166079" opacity="0.9"/>
+  <path d="M150 500 h90 M420 560 h120 M760 505 h80 M980 585 h110 M260 660 h140 M700 665 h150" stroke="#e9fbfb" stroke-width="6" stroke-linecap="round" opacity="0.5"/>
+</svg>

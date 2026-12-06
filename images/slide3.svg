@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="Evergreen forest hills in soft morning light">
+  <defs>
+    <linearGradient id="sky3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#dff3e3"/>
+      <stop offset="0.6" stop-color="#f3faf0"/>
+      <stop offset="1" stop-color="#fdf8e9"/>
+    </linearGradient>
+    <linearGradient id="hill3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4f9a6a"/>
+      <stop offset="1" stop-color="#1f5c45"/>
+    </linearGradient>
+    <linearGradient id="hill3b" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3b8358"/>
+      <stop offset="1" stop-color="#164a37"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#sky3)"/>
+  <circle cx="300" cy="210" r="100" fill="#fff4c4" opacity="0.65"/>
+  <circle cx="300" cy="210" r="52" fill="#fff1b8"/>
+  <path d="M0 470 Q200 360 420 450 T820 420 T1200 470 L1200 750 L0 750 Z" fill="#8fc7a2" opacity="0.7"/>
+  <path d="M0 540 Q240 450 500 530 T900 500 T1200 540 L1200 750 L0 750 Z" fill="url(#hill3)"/>
+  <path d="M0 640 Q260 540 560 630 T1000 610 T1200 650 L1200 750 L0 750 Z" fill="url(#hill3b)"/>
+  <g fill="#123d2e">
+    <path d="M180 610 l38 -120 l38 120 z"/>
+    <path d="M180 570 l38 -110 l38 110 z" opacity="0.9"/>
+    <path d="M840 585 l44 -140 l44 140 z"/>
+    <path d="M840 540 l44 -125 l44 125 z" opacity="0.9"/>
+    <path d="M1040 625 l34 -108 l34 108 z"/>
+  </g>
+  <g fill="#0d3327">
+    <path d="M330 660 l46 -150 l46 150 z"/>
+    <path d="M330 610 l46 -135 l46 135 z" opacity="0.92"/>
+    <path d="M610 650 l40 -128 l40 128 z"/>
+    <path d="M610 610 l40 -118 l40 118 z" opacity="0.92"/>
+  </g>
+</svg>

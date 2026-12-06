@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" role="img" aria-label="Silent desert dunes beneath a starry night sky">
+  <defs>
+    <linearGradient id="sky4" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0d1338"/>
+      <stop offset="0.55" stop-color="#2a2a62"/>
+      <stop offset="1" stop-color="#6b3f72"/>
+    </linearGradient>
+    <radialGradient id="moon4" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#fffdf2"/>
+      <stop offset="1" stop-color="#f4e6b8"/>
+    </radialGradient>
+    <linearGradient id="dune1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7a4a75"/>
+      <stop offset="1" stop-color="#3f2352"/>
+    </linearGradient>
+    <linearGradient id="dune2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#4e2c5c"/>
+      <stop offset="1" stop-color="#241338"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="url(#sky4)"/>
+  <circle cx="920" cy="180" r="120" fill="#fff8dc" opacity="0.12"/>
+  <circle cx="920" cy="180" r="60" fill="url(#moon4)"/>
+  <circle cx="900" cy="165" r="9" fill="#e8d9a8" opacity="0.55"/>
+  <circle cx="938" cy="196" r="6" fill="#e8d9a8" opacity="0.45"/>
+  <circle cx="925" cy="158" r="4" fill="#e8d9a8" opacity="0.4"/>
+  <g fill="#ffffff">
+    <circle cx="140" cy="120" r="2.5" opacity="0.9"/>
+    <circle cx="260" cy="200" r="1.8" opacity="0.7"/>
+    <circle cx="380" cy="90" r="2.2" opacity="0.8"/>
+    <circle cx="520" cy="160" r="1.6" opacity="0.6"/>
+    <circle cx="640" cy="100" r="2.4" opacity="0.85"/>
+    <circle cx="760" cy="230" r="1.7" opacity="0.6"/>
+    <circle cx="1060" cy="120" r="2.1" opacity="0.8"/>
+    <circle cx="1120" cy="300" r="1.8" opacity="0.6"/>
+    <circle cx="180" cy="320" r="2" opacity="0.7"/>
+    <circle cx="460" cy="280" r="1.6" opacity="0.55"/>
+    <circle cx="700" cy="330" r="1.9" opacity="0.6"/>
+    <circle cx="980" cy="350" r="1.7" opacity="0.55"/>
+  </g>
+  <path d="M0 520 Q260 400 560 500 T1200 470 L1200 750 L0 750 Z" fill="url(#dune1)"/>
+  <path d="M0 640 Q320 520 680 630 T1200 590 L1200 750 L0 750 Z" fill="url(#dune2)"/>
+  <path d="M0 700 Q380 620 760 700 T1200 690 L1200 750 L0 750 Z" fill="#160b26"/>
+</svg>
